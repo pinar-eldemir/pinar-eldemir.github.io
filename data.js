@@ -386,11 +386,8 @@ window.CV_DATA = {
         year: "2024–2026",
         title: "Academic Career Trajectories in Switzerland & Interactive Map",
         description: "Longitudinal analysis of professorial career pathways across institutions, countries, and career stages in Switzerland, accompanied by a structured coding scheme and an anonymized interactive trajectory map.",
-        tags: ["Academic Careers", "Python", "Interactive Map", "Anonymized Data"],
-        links: [
-          { label: "Interactive Map", url: "https://pinar-eldemir.github.io/professor-careers-switzerland/" },
-          { label: "GitHub", url: "https://github.com/pinar-eldemir/professor-careers-switzerland" }
-        ]
+        tags: ["Academic Careers", "Python", "Interactive Map", "Forthcoming"],
+        links: []
       },
       {
         id: "rehes-web",
@@ -876,11 +873,8 @@ window.CV_DATA = {
         year: "2024–2026",
         title: "İsviçre'de Akademik Kariyer Yörüngeleri & Etkileşimli Harita",
         description: "İsviçre'deki profesörlük kariyer yollarının kurumlar, ülkeler ve kariyer aşamaları boyunca boylamsal analizi, yapılandırılmış kodlama şeması ve anonimleştirilmiş etkileşimli haritası.",
-        tags: ["Akademik Kariyerler", "Python", "Etkileşimli Harita", "Anonim Veri"],
-        links: [
-          { label: "Etkileşimli Harita", url: "https://pinar-eldemir.github.io/professor-careers-switzerland/" },
-          { label: "GitHub", url: "https://github.com/pinar-eldemir/professor-careers-switzerland" }
-        ]
+        tags: ["Akademik Kariyerler", "Python", "Etkileşimli Harita", "Yakında"],
+        links: []
       },
       {
         id: "rehes-web",
@@ -1366,11 +1360,8 @@ window.CV_DATA = {
         year: "2024–2026",
         title: "Traiettorie di Carriera Accademica in Svizzera & Mappa Interattiva",
         description: "Analisi longitudinale dei percorsi verso la cattedra tra istituzioni, paesi e tappe di carriera in Svizzera, corredata da schema di codifica strutturato e mappa interattiva anonimizzata.",
-        tags: ["Carriere Accademiche", "Python", "Mappa Interattiva", "Dati Anonimizzati"],
-        links: [
-          { label: "Mappa Interattiva", url: "https://pinar-eldemir.github.io/professor-careers-switzerland/" },
-          { label: "GitHub", url: "https://github.com/pinar-eldemir/professor-careers-switzerland" }
-        ]
+        tags: ["Carriere Accademiche", "Python", "Mappa Interattiva", "In arrivo"],
+        links: []
       },
       {
         id: "rehes-web",
@@ -1856,11 +1847,8 @@ window.CV_DATA = {
         year: "2024–2026",
         title: "Akademische Karriereverläufe in der Schweiz & Interaktive Karte",
         description: "Längsschnittanalyse akademischer Karrierepfade über Institutionen, Länder und Karrierestufen in der Schweiz, ergänzt durch ein strukturiertes Kodierschema und eine anonymisierte interaktive Karte.",
-        tags: ["Akademische Karrieren", "Python", "Interaktive Karte", "Anonymisierte Daten"],
-        links: [
-          { label: "Interaktive Karte", url: "https://pinar-eldemir.github.io/professor-careers-switzerland/" },
-          { label: "GitHub", url: "https://github.com/pinar-eldemir/professor-careers-switzerland" }
-        ]
+        tags: ["Akademische Karrieren", "Python", "Interaktive Karte", "In Vorbereitung"],
+        links: []
       },
       {
         id: "rehes-web",
