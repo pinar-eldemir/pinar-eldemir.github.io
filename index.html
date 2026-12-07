@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pınar Eldemir — Academic CV &amp; Portfolio</title>
+  <meta name="description" content="Academic CV and portfolio of Pınar Eldemir, PhD Candidate at Università della Svizzera italiana (USI), Lugano, Switzerland." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <!-- Interactive Web View -->
+  <div id="web-app">
+    <div class="swiss-bar" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="#top">
+          <span class="brand-monogram" aria-hidden="true">PE</span>
+          <span>Pınar Eldemir</span>
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#about" data-nav="about">Profile</a></li>
+            <li><a href="#experience" data-nav="experience">Education &amp; Experience</a></li>
+            <li><a href="#portfolio" data-nav="portfolio">Portfolio</a></li>
+            <li><a href="#publications" data-nav="publications">Publications</a></li>
+            <li><a href="#conferences" data-nav="conferences">Conferences</a></li>
+            <li><a href="#methods" data-nav="methods">Skills</a></li>
+            <li><a href="#service" data-nav="service">Service &amp; Training</a></li>
+          </ul>
+        </nav>
+
+        <div class="topbar-controls">
+          <div class="lang-switcher" role="group" aria-label="Language selector">
+            <button type="button" class="lang-btn active" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="tr">TR</button>
+            <button type="button" class="lang-btn" data-lang="it">IT</button>
+            <button type="button" class="lang-btn" data-lang="de">DE</button>
+          </div>
+
+          <button type="button" class="ctrl-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle color theme">
+            <span id="theme-icon" aria-hidden="true">☾</span>
+          </button>
+
+          <button type="button" class="ctrl-btn ctrl-btn-primary" id="print-btn" aria-label="Print or save CV as PDF">
+            <span aria-hidden="true">⎙</span>
+            <span class="btn-label" id="print-label">Print / PDF CV</span>
+          </button>
+
+          <button type="button" class="ctrl-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+            <span aria-hidden="true">☰</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Swiss Editorial Masthead -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-eyebrow" id="hero-eyebrow"></p>
+          <h1 id="hero-name">Pınar Eldemir</h1>
+          <p class="hero-role" id="hero-role"></p>
+          <p class="hero-affiliation" id="hero-affiliation"></p>
+          <p class="hero-summary" id="hero-summary"></p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="hero-print-btn"></button>
+            <button type="button" class="btn btn-secondary" id="hero-print-compact-btn"></button>
+            <a class="btn btn-secondary" id="cta-email" href="mailto:pinar.eldemir@usi.ch"></a>
+            <a class="btn btn-secondary" id="cta-portfolio" href="#portfolio"></a>
+          </div>
+
+          <div class="hero-meta-links" id="hero-links"></div>
+        </div>
+
+        <figure class="portrait-wrap" style="margin:0;">
+          <div class="portrait-frame">
+            <img src="assets/portrait.jpg" alt="Portrait of Pınar Eldemir" />
+          </div>
+          <figcaption class="portrait-caption">
+            <span>Lugano, CH</span>
+            <span>USI · ICPP</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <main>
+      <!-- 01 Profile -->
+      <section class="swiss-section" id="about">
+        <div class="container swiss-grid">
+          <div class="swiss-rail">
+            <span class="section-num" id="about-num">01</span>
+            <h2 class="section-title" id="about-title"></h2>
+          </div>
+          <div>
+            <div class="prose" id="about-paragraphs"></div>
+            <div class="highlights-grid" id="about-highlights"></div>
+            <div class="interests-block">
+              <h3 class="mini-label" id="interests-title"></h3>
+              <div class="interest-list" id="interests-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 Education & Experience -->
+      <section class="swiss-section" id="experience">
+        <div class="container swiss-grid">
+          <div class="swiss-rail">
+            <span class="section-num" id="edu-exp-num">02</span>
+            <h2 class="section-title" id="edu-exp-title"></h2>
+          </div>
+          <div>
+            <div class="sub-block">
+              <h3 class="sub-block-title" id="edu-title"></h3>
+              <div id="edu-timeline"></div>
+            </div>
+            <div class="sub-block">
+              <h3 class="sub-block-title" id="exp-title"></h3>
+              <div id="exp-timeline"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 Portfolio -->
+      <section class="swiss-section" id="portfolio">
+        <div class="container swiss-grid">
+          <div class="swiss-rail">
+            <span class="section-num" id="portfolio-num">03</span>
+            <h2 class="section-title" id="portfolio-title"></h2>
+            <p class="section-subtitle" id="portfolio-subtitle"></p>
+          </div>
+          <div>
+            <div class="filter-bar" id="portfolio-filters" role="group" aria-label="Portfolio filters"></div>
+            <div class="portfolio-grid" id="portfolio-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 Publications -->
+      <section class="swiss-section" id="publications">
+        <div class="container swiss-grid">
+          <div class="swiss-rail">
+            <span class="section-num" id="publications-num">04</span>
+            <h2 class="section-title" id="publications-title"></h2>
+            <p class="section-subtitle" id="publications-subtitle"></p>
+          </div>
+          <div>
+            <div class="filter-bar" id="pub-filters" role="group" aria-label="Publication filters"></div>
+            <div class="swiss-table" id="publications-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 Conferences (Complete 2022-2026 Record) -->
+      <section class="swiss-section" id="conferences">
+        <div class="container swiss-grid">
+          <div class="swiss-rail">
+            <span class="section-num" id="conferences-num">05</span>
+            <h2 class="section-title" id="conferences-title"></h2>
+            <p class="section-subtitle" id="conferences-subtitle"></p>
+          </div>
+          <div>
+            <div class="filter-bar" id="conf-filters" role="group" aria-label="Conference filters"></div>
+            <div class="swiss-table" id="conferences-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 Methods, Software & Languages -->
+      <section class="swiss-section" id="methods">
+        <div class="container swiss-grid">
+          <div class="swiss-rail">
+            <span class="section-num" id="methods-num">06</span>
+            <h2 class="section-title" id="methods-title"></h2>
+          </div>
+          <div>
+            <div class="methods-grid">
+              <div class="method-col">
+                <h3 id="methods-ai-title"></h3>
+                <ul class="clean-list" id="methods-ai-list"></ul>
+              </div>
+              <div class="method-col">
+                <h3 id="methods-quant-title"></h3>
+                <ul class="clean-list" id="methods-quant-list"></ul>
+              </div>
+              <div class="method-col">
+                <h3 id="methods-it-title"></h3>
+                <ul class="clean-list" id="methods-it-list"></ul>
+              </div>
+              <div class="method-col">
+                <h3 id="methods-qual-title"></h3>
+                <ul class="clean-list" id="methods-qual-list"></ul>
+              </div>
+            </div>
+            <div class="lang-grid" id="languages-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 Academic Service, Training & Pedagogy -->
+      <section class="swiss-section" id="service">
+        <div class="container swiss-grid">
+          <div class="swiss-rail">
+            <span class="section-num" id="training-service-num">07</span>
+            <h2 class="section-title" id="training-service-title"></h2>
+          </div>
+          <div>
+            <h3 class="mini-label" id="service-title"></h3>
+            <div class="service-table" id="service-list"></div>
+
+            <div class="training-split">
+              <div class="method-col">
+                <h3 id="training-title"></h3>
+                <ul class="clean-list" id="training-list"></ul>
+              </div>
+              <div class="method-col">
+                <h3 id="pedagogy-title"></h3>
+                <ul class="clean-list" id="pedagogy-list"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Contact Strip -->
+    <section class="contact-strip" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <h2 id="contact-title"></h2>
+          <p id="contact-text"></p>
+        </div>
+        <div class="contact-actions" id="contact-actions"></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-inner">
+        <span id="footer-note"></span>
+        <a href="#top" id="back-to-top">↑ Top</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Dedicated Print / PDF Academic CV Layout (Shown Only When Printing / Saving PDF) -->
+  <article id="print-cv" aria-label="Printable Academic Curriculum Vitae"></article>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
