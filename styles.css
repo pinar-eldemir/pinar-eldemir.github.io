@@ -1,0 +1,1312 @@
+/* ============================================================
+   Pınar Eldemir — Swiss Academic Editorial CV & Portfolio
+   Style: International Typographic Style · Deep Navy & Royal Purple
+   ============================================================ */
+
+:root {
+  --bg: #faf9fc;
+  --surface: #ffffff;
+  --surface-subtle: #f3f1f8;
+  --ink: #0c142c;
+  --ink-secondary: #2e3754;
+  --ink-muted: #5d6684;
+  --navy: #0c142c;
+  --navy-accent: #182552;
+  --purple: #522d8f;
+  --purple-bright: #6f3ec2;
+  --purple-tint: rgba(82, 45, 143, 0.08);
+  --rule: rgba(12, 20, 44, 0.14);
+  --rule-strong: #0c142c;
+  --rule-purple: rgba(82, 45, 143, 0.35);
+
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #080d1d;
+  --surface: #0e152c;
+  --surface-subtle: #141d3a;
+  --ink: #f3f2fa;
+  --ink-secondary: #c5cbe3;
+  --ink-muted: #8b94b8;
+  --navy: #0b1126;
+  --navy-accent: #1e2d66;
+  --purple: #be9aff;
+  --purple-bright: #d4bcff;
+  --purple-tint: rgba(190, 154, 255, 0.12);
+  --rule: rgba(190, 154, 255, 0.18);
+  --rule-strong: rgba(243, 242, 250, 0.72);
+  --rule-purple: rgba(190, 154, 255, 0.45);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+a {
+  color: var(--purple);
+  text-decoration: none;
+  transition: color 0.16s ease, border-color 0.16s ease;
+}
+
+a:hover {
+  color: var(--purple-bright);
+}
+
+.container {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* ---------- Swiss Architectural Top Accent ---------- */
+.swiss-bar {
+  height: 4px;
+  background: linear-gradient(90deg, #0c142c 0%, #1d2b64 55%, #522d8f 100%);
+}
+
+/* ---------- Sticky Navigation ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg);
+  border-bottom: 1px solid var(--rule);
+  backdrop-filter: blur(12px);
+}
+
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 60px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.brand-monogram {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #ffffff;
+  background: var(--navy-accent);
+  padding: 3px 6px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: var(--ink-muted);
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 6px 9px;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--ink);
+  border-bottom-color: var(--purple);
+}
+
+.topbar-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lang-switcher {
+  display: inline-flex;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+}
+
+.lang-btn {
+  background: transparent;
+  border: none;
+  border-right: 1px solid var(--rule);
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 5px 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.lang-btn:last-child {
+  border-right: none;
+}
+
+.lang-btn:hover {
+  color: var(--ink);
+}
+
+.lang-btn.active {
+  background: var(--navy-accent);
+  color: #ffffff;
+}
+
+.ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.ctrl-btn:hover {
+  border-color: var(--purple);
+  color: var(--purple);
+}
+
+.ctrl-btn-primary {
+  background: var(--purple);
+  border-color: var(--purple);
+  color: #ffffff;
+}
+
+.ctrl-btn-primary:hover {
+  background: var(--navy-accent);
+  border-color: var(--navy-accent);
+  color: #ffffff;
+}
+
+.mobile-menu-btn {
+  display: none;
+}
+
+/* ---------- Swiss Masthead Hero ---------- */
+.hero {
+  padding: 64px 0 56px;
+  border-bottom: 2px solid var(--rule-strong);
+  background: var(--surface);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 240px;
+  gap: 56px;
+  align-items: start;
+}
+
+.hero-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--purple);
+  margin: 0 0 14px;
+}
+
+.hero h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.8rem, 5.2vw, 4.1rem);
+  font-weight: 600;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0 0 14px;
+}
+
+.hero-role {
+  font-size: 1.04rem;
+  font-weight: 600;
+  color: var(--navy-accent);
+  margin: 0 0 6px;
+}
+
+[data-theme="dark"] .hero-role {
+  color: var(--purple);
+}
+
+.hero-affiliation {
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+  margin: 0 0 22px;
+}
+
+.hero-summary {
+  font-size: 1rem;
+  color: var(--ink-secondary);
+  max-width: 680px;
+  margin: 0 0 28px;
+  line-height: 1.72;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: 1px solid var(--rule-strong);
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.btn-primary {
+  background: var(--navy-accent);
+  border-color: var(--navy-accent);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: var(--purple);
+  border-color: var(--purple);
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--ink);
+}
+
+.btn-secondary:hover {
+  border-color: var(--purple);
+  color: var(--purple);
+}
+
+.hero-meta-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.hero-meta-links a {
+  color: var(--ink-secondary);
+}
+
+.hero-meta-links a:hover {
+  color: var(--purple);
+}
+
+/* Portrait Frame — Swiss Editorial Style */
+.portrait-wrap {
+  position: relative;
+}
+
+.portrait-frame {
+  position: relative;
+  border: 1px solid var(--rule-strong);
+  background: var(--surface-subtle);
+  padding: 6px;
+}
+
+.portrait-frame::after {
+  content: "";
+  position: absolute;
+  inset: 8px -8px -8px 8px;
+  border: 1px solid var(--rule-purple);
+  z-index: -1;
+}
+
+.portrait-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 4.4;
+  object-fit: cover;
+  object-position: center top;
+  filter: contrast(1.02);
+}
+
+.portrait-caption {
+  margin-top: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ---------- Swiss Asymmetric Section Grid ---------- */
+.swiss-section {
+  padding: 60px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.swiss-section:last-of-type {
+  border-bottom: none;
+}
+
+.swiss-grid {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 44px;
+  align-items: start;
+}
+
+.swiss-rail {
+  position: sticky;
+  top: 84px;
+}
+
+.section-num {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--purple);
+  border-bottom: 2px solid var(--purple);
+  padding-bottom: 3px;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  font-weight: 600;
+  line-height: 1.18;
+  color: var(--ink);
+  margin: 0 0 10px;
+}
+
+.section-subtitle {
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  margin: 0;
+  line-height: 1.55;
+}
+
+/* ---------- 01 Profile ---------- */
+.prose p {
+  font-size: 1rem;
+  color: var(--ink-secondary);
+  margin: 0 0 16px;
+  line-height: 1.78;
+}
+
+.prose p:last-child {
+  margin-bottom: 0;
+}
+
+.interests-block {
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+}
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 26px;
+}
+
+.highlight-card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-top: 2px solid var(--purple);
+  padding: 16px 18px;
+}
+
+.highlight-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--purple);
+  margin: 0 0 6px;
+}
+
+.highlight-title {
+  font-family: var(--font-serif);
+  font-size: 1.06rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 6px;
+  line-height: 1.28;
+}
+
+.highlight-text {
+  font-size: 0.84rem;
+  color: var(--ink-secondary);
+  margin: 0;
+  line-height: 1.55;
+}
+
+.mini-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--purple);
+  margin: 0 0 12px;
+}
+
+.interest-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.interest-tag {
+  font-size: 0.83rem;
+  font-weight: 500;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--purple);
+  padding: 5px 12px;
+}
+
+/* ---------- Filters ---------- */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 24px;
+}
+
+.filter-btn {
+  background: transparent;
+  border: 1px solid var(--rule);
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--purple);
+  color: var(--purple);
+}
+
+.filter-btn.active {
+  background: var(--navy-accent);
+  border-color: var(--navy-accent);
+  color: #ffffff;
+}
+
+/* ---------- 02 Portfolio Grid ---------- */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.work-card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--navy-accent);
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.work-card:hover {
+  border-top-color: var(--purple);
+  transform: translateY(-2px);
+}
+
+.work-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.work-cat {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--purple);
+}
+
+.work-year {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+.work-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.24rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink);
+  margin: 0 0 10px;
+}
+
+.work-card p {
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+  margin: 0 0 16px;
+  flex-grow: 1;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  color: var(--ink-muted);
+  background: var(--surface-subtle);
+  padding: 3px 7px;
+}
+
+.work-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+/* ---------- 03 Publications (Swiss Tabular Rows) ---------- */
+.swiss-table {
+  border-top: 1px solid var(--rule-strong);
+}
+
+.swiss-row {
+  display: grid;
+  grid-template-columns: 84px 1fr;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--rule);
+  align-items: baseline;
+}
+
+.row-date {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--purple);
+}
+
+.row-kicker {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+
+.row-title {
+  font-family: var(--font-serif);
+  font-size: 1.14rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 4px;
+  line-height: 1.35;
+}
+
+.row-authors {
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+  margin: 0 0 3px;
+}
+
+.row-venue {
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  font-style: italic;
+  margin: 0;
+}
+
+.row-link {
+  display: inline-block;
+  margin-top: 7px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.pub-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 8px;
+}
+
+.pub-actions .row-link {
+  margin-top: 0;
+}
+
+.cite-btn {
+  background: transparent;
+  border: 1px solid var(--rule);
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 3px 8px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+.cite-btn:hover {
+  border-color: var(--purple);
+  color: var(--purple);
+}
+
+.cite-btn.copied {
+  background: var(--purple);
+  border-color: var(--purple);
+  color: #ffffff;
+}
+
+/* ---------- 04 Education & Experience ---------- */
+.sub-block {
+  margin-bottom: 36px;
+}
+
+.sub-block:last-child {
+  margin-bottom: 0;
+}
+
+.sub-block-title {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule-strong);
+  margin: 0 0 4px;
+}
+
+.cv-entry {
+  display: grid;
+  grid-template-columns: 136px 1fr;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--rule);
+  align-items: baseline;
+}
+
+.cv-period {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--purple);
+}
+
+.cv-heading {
+  font-family: var(--font-serif);
+  font-size: 1.16rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 2px;
+}
+
+.cv-org {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  margin: 0 0 8px;
+}
+
+.cv-bullets {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+}
+
+.cv-bullets li {
+  margin-bottom: 5px;
+}
+
+.cv-bullets li:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- 05 Conferences (All 24, Clean Swiss Index) ---------- */
+.conf-count {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  margin-left: auto;
+  align-self: center;
+}
+
+.conf-row {
+  display: grid;
+  grid-template-columns: 84px 1fr;
+  gap: 20px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--rule);
+  align-items: baseline;
+}
+
+.conf-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+  margin-bottom: 3px;
+}
+
+.conf-event {
+  font-weight: 600;
+  font-size: 0.94rem;
+  color: var(--ink);
+}
+
+.conf-loc {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.conf-role {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--purple);
+  background: var(--purple-tint);
+  padding: 2px 7px;
+}
+
+.conf-title {
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+/* ---------- 06 Methods & Languages ---------- */
+.methods-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+.method-col {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  padding: 22px;
+}
+
+.method-col h3 {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--purple);
+  margin: 0 0 14px;
+}
+
+.clean-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.clean-list li {
+  position: relative;
+  padding-left: 14px;
+  font-size: 0.89rem;
+  color: var(--ink-secondary);
+}
+
+.clean-list li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--purple);
+}
+
+.lang-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.lang-box {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  padding: 14px 16px;
+}
+
+.lang-name {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+
+.lang-level {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--purple);
+  margin-bottom: 8px;
+}
+
+.lang-bar {
+  height: 4px;
+  background: var(--surface-subtle);
+}
+
+.lang-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--navy-accent), var(--purple));
+}
+
+/* ---------- 07 Service & Training ---------- */
+.service-table {
+  border-top: 1px solid var(--rule-strong);
+  margin-bottom: 34px;
+}
+
+.service-row {
+  display: grid;
+  grid-template-columns: 136px 1fr;
+  gap: 20px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--rule);
+  align-items: baseline;
+}
+
+.service-text {
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.training-split {
+  display: grid;
+  grid-template-columns: 1.4fr 0.85fr;
+  gap: 24px;
+}
+
+/* ---------- Contact Strip & Footer ---------- */
+.contact-strip {
+  background: var(--navy);
+  color: #f4f2fc;
+  padding: 44px 0;
+  border-top: 3px solid var(--purple);
+}
+
+.contact-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.contact-strip h2 {
+  font-family: var(--font-serif);
+  font-size: 1.85rem;
+  font-weight: 600;
+  margin: 0 0 6px;
+  color: #ffffff;
+}
+
+.contact-strip p {
+  margin: 0;
+  max-width: 600px;
+  color: rgba(235, 232, 252, 0.82);
+  font-size: 0.95rem;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.contact-strip .btn-primary {
+  background: #6f3ec2;
+  border-color: #6f3ec2;
+}
+
+.contact-strip .btn-primary:hover {
+  background: #8454d6;
+  border-color: #8454d6;
+}
+
+.contact-strip .btn-secondary {
+  border-color: rgba(235, 232, 252, 0.35);
+  color: #f4f2fc;
+}
+
+.contact-strip .btn-secondary:hover {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+footer {
+  background: var(--bg);
+  border-top: 1px solid var(--rule);
+  padding: 22px 0 32px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ---------- Print-Only Dedicated Academic CV (Hidden on Screen) ---------- */
+#print-cv {
+  display: none;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 980px) {
+  .swiss-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .swiss-rail {
+    position: static;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr 190px;
+    gap: 32px;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    border-bottom: 1px solid var(--rule-strong);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 12px 24px 16px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portrait-wrap {
+    max-width: 200px;
+    order: -1;
+  }
+
+  .portfolio-grid,
+  .methods-grid,
+  .training-split,
+  .highlights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lang-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cv-entry,
+  .service-row,
+  .swiss-row,
+  .conf-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .ctrl-btn .btn-label {
+    display: none;
+  }
+}
+
+/* ============================================================
+   DEDICATED SWISS / LATEX ACADEMIC CV FOR PRINT & SAVE AS PDF
+   ============================================================ */
+@page {
+  size: A4;
+  margin: 14mm 16mm 15mm 16mm;
+}
+
+@media print {
+  html, body {
+    background: #ffffff !important;
+    color: #111524 !important;
+    font-size: 9.5pt !important;
+    line-height: 1.42 !important;
+  }
+
+  #web-app {
+    display: none !important;
+  }
+
+  #print-cv {
+    display: block !important;
+    font-family: 'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif;
+    color: #111524;
+  }
+
+  .pcv-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+    border-bottom: 1.8px solid #16214d;
+  }
+
+  .pcv-name {
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: 22pt;
+    font-weight: 600;
+    color: #0c142c;
+    margin: 0 0 2px;
+    line-height: 1.1;
+  }
+
+  .pcv-sub {
+    font-size: 9.5pt;
+    font-weight: 600;
+    color: #522d8f;
+    margin: 0 0 4px;
+  }
+
+  .pcv-affil {
+    font-size: 8.8pt;
+    color: #3a425c;
+    margin: 0 0 5px;
+  }
+
+  .pcv-contact {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 7.8pt;
+    color: #2e3754;
+    margin: 0;
+  }
+
+  .pcv-photo {
+    width: 24mm;
+    height: 27mm;
+    object-fit: cover;
+    object-position: center top;
+    border: 0.75px solid #16214d;
+    flex-shrink: 0;
+  }
+
+  .pcv-section {
+    margin-bottom: 12px;
+  }
+
+  .pcv-section-title {
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: 11.5pt;
+    font-weight: 600;
+    color: #16214d;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 0.8px solid #522d8f;
+    padding-bottom: 2px;
+    margin: 0 0 7px;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  .pcv-profile {
+    font-size: 8.8pt;
+    color: #222940;
+    margin: 0 0 5px;
+    text-align: justify;
+  }
+
+  .pcv-interests {
+    font-size: 8.5pt;
+    color: #3a425c;
+    margin: 0;
+  }
+
+  .pcv-row {
+    display: grid;
+    grid-template-columns: 28mm 1fr;
+    gap: 6mm;
+    margin-bottom: 6px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .pcv-date {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 7.8pt;
+    font-weight: 600;
+    color: #522d8f;
+    padding-top: 1px;
+  }
+
+  .pcv-entry-title {
+    font-weight: 700;
+    font-size: 9.2pt;
+    color: #0c142c;
+    margin: 0;
+  }
+
+  .pcv-entry-org {
+    font-size: 8.6pt;
+    color: #464f6d;
+    margin: 0 0 2px;
+  }
+
+  .pcv-bullets {
+    margin: 2px 0 0;
+    padding-left: 14px;
+    font-size: 8.5pt;
+    color: #222940;
+  }
+
+  .pcv-bullets li {
+    margin-bottom: 2px;
+  }
+
+  .pcv-pub {
+    display: grid;
+    grid-template-columns: 14mm 1fr;
+    gap: 4mm;
+    margin-bottom: 4.5px;
+    font-size: 8.6pt;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .pcv-conf {
+    display: grid;
+    grid-template-columns: 16mm 1fr;
+    gap: 4mm;
+    margin-bottom: 3.5px;
+    font-size: 8.3pt;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .pcv-two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8mm;
+  }
+
+  .pcv-subhead {
+    font-weight: 700;
+    font-size: 8.5pt;
+    color: #16214d;
+    margin: 0 0 3px;
+  }
+
+  .pcv-compact-list {
+    margin: 0;
+    padding-left: 13px;
+    font-size: 8.3pt;
+    color: #222940;
+  }
+
+  .pcv-compact-list li {
+    margin-bottom: 2px;
+  }
+
+  a {
+    color: #16214d !important;
+    text-decoration: none !important;
+  }
+}
