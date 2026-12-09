@@ -708,6 +708,7 @@ window.CV_DATA = {
       { period: "Honors & Awards", text: "CAITY Caucus Conference Paper Prize · Full Tuition Scholarship for MA (Kadir Has University)." }
     ],
     training: [
+      "2026 · Innosuisse Entrepreneurship Training — Module 2: Business Concept (USI Startup Centre, SUPSI & Fondazione Agire; funded by Innosuisse – Swiss Innovation Agency)",
       "2026 · Design Thinking for Research — Sebastian Kernbach (USI Summer School)",
       "2025 · Methods to Improve your Theoretical Argument — Derek Beach (USI Summer School)",
       "2025 · Developing Theory and Theoretical Contributions — Joep Cornelissen (USI)",
@@ -1195,6 +1196,7 @@ window.CV_DATA = {
       { period: "Ödüller & Burslar", text: "CAITY Caucus Konferans Bildiri Ödülü · Kadir Has Üniversitesi Yüksek Lisans Tam Eğitim Bursu." }
     ],
     training: [
+      "2026 · Innosuisse Girişimcilik Eğitimi — Modül 2: Business Concept (USI Startup Centre, SUPSI & Fondazione Agire; Innosuisse – İsviçre İnovasyon Ajansı destekli)",
       "2026 · Araştırma için Tasarım Odaklı Düşünme — Sebastian Kernbach (USI Yaz Okulu)",
       "2025 · Kuramsal Argümanları Güçlendirme Yöntemleri — Derek Beach (USI Yaz Okulu)",
       "2025 · Kuram Geliştirme ve Kuramsal Katkılar — Joep Cornelissen (USI)",
@@ -1682,6 +1684,7 @@ window.CV_DATA = {
       { period: "Premi & Riconoscimenti", text: "CAITY Caucus Conference Paper Prize · Borsa di studio integrale MA (Kadir Has University)." }
     ],
     training: [
+      "2026 · Innosuisse Entrepreneurship Training — Modulo 2: Business Concept (USI Startup Centre, SUPSI & Fondazione Agire; finanziato da Innosuisse – Agenzia svizzera per l'innovazione)",
       "2026 · Design Thinking for Research — Sebastian Kernbach (USI Summer School)",
       "2025 · Methods to Improve your Theoretical Argument — Derek Beach (USI Summer School)",
       "2025 · Developing Theory and Theoretical Contributions — Joep Cornelissen (USI)",
@@ -2169,6 +2172,7 @@ window.CV_DATA = {
       { period: "Auszeichnungen", text: "CAITY Caucus Conference Paper Prize · Vollstipendium für den Masterstudiengang (Kadir Has University)." }
     ],
     training: [
+      "2026 · Innosuisse Entrepreneurship Training — Modul 2: Business Concept (USI Startup Centre, SUPSI & Fondazione Agire; gefördert durch Innosuisse – Schweizerische Agentur für Innovationsförderung)",
       "2026 · Design Thinking for Research — Sebastian Kernbach (USI Summer School)",
       "2025 · Methods to Improve your Theoretical Argument — Derek Beach (USI Summer School)",
       "2025 · Developing Theory and Theoretical Contributions — Joep Cornelissen (USI)",
